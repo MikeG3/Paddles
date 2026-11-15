@@ -97,6 +97,14 @@ var AubreyIslandMarker = L.marker([44.295961, -76.192932], { icon: tentMarkerIco
     
 `);
 
+var halfMoonBayMarker = L.marker([44.301613, -76.175219])
+    .addTo(map)
+    .bindPopup(`
+    <h3>Half Moon Bay</h3>
+    <p>Scenic spot in the Thousand Islands</p>
+    <iframe width="250" src="https://www.youtube.com/embed/t8aEFyBWfvc?si=RBDbpJDixvHbPLz8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+`);
+
 var BeaurivageIslandsMarker = L.marker([44.303508, -76.188002], { icon: tentMarkerIcon })
     .addTo(map)
     .bindPopup(`
