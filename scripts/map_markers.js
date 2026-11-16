@@ -47,6 +47,7 @@ var timberBayMarker = L.marker([45.636095, -82.224167])
     .bindPopup(`
     <h3>Timber Bay Nature Preserve</h3>
     <p>On the open shores of the Lake Huron side of Manitoulin Island, this was a destination for a day paddle from Providence Bay I enjoyed when the weather permitted</p>
+    <img src="images/gallery/TimberBay.webp" style="width:250px;border-radius:10px;">
 `);
 
 /* ========================================= */
@@ -339,7 +340,7 @@ var thomasBayMarker = L.marker([45.988929, -81.447313], { icon: tentMarkerIcon }
     .bindPopup(`
     <h3>First campsite in Killarney</h3>
     <p>With a thunderstorm rolling in the distance, I was forced to shore here</p>
-    <img src="images/gallery/pei/Thomas_Bay_Shore.webp" style="width:250px;border-radius:10px;">
+    <img src="images/gallery/pei/Thomas_Bay_Sunset.webp" style="width:250px;border-radius:10px;">
 `);
 /* ========================================= */
 /* GEORGE ISLAND*/
@@ -397,7 +398,7 @@ var snugHarborMarker = L.marker([45.956323, -81.644473], { icon: tentMarkerIcon 
     .bindPopup(`
     <h3>Camping spot in Snug Harbor</h3>
     <p></p>
-    <img src="images/gallery/northChannel/SnugHarborSunset.webp" style="width:250px;border-radius:10px;">
+    <img src="images/gallery/killarney/Kayak Camping in Snug Harbor in the Killarney Bay in Killarney Ontario Canada.webp" style="width:250px;border-radius:10px;">
 `);
 
 /* ========================================= */
