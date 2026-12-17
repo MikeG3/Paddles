@@ -685,28 +685,57 @@ PHOTOS
 
 .story-photo img {
     width: 100%;
-    display: block;
     border-radius: 18px;
     box-shadow: 0 20px 50px rgba(0, 0, 0, .45);
 }
 
-.story-photo-scene-2 figcaption {
-    text-align: center;
+figure.story-photo-scene-2 {
+    position: relative;  /* Anchors the caption inside the image */
+    width: 60%;
+    margin: 0 auto;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .45);
+    border: solid 3px rgba(0, 0, 0, .9);
+    box-sizing: border-box;
+    background-color: #0a0c0f; /* 1. Fills any 1px subpixel gap with dark color instead of showing the photo */
 }
 
 .story-photo-scene-2 img {
-    width: 60%;
+    width: 100%;
     display: block;
-    border-radius: 18px;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, .45);
-    margin-left: auto;
-    margin-right: auto;
-    border: solid 3px rgba(0, 0, 0, .9);
+}
+
+.story-photo-scene-2 figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: #fff;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.35) 65%, transparent 100%);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    bottom: -1px; /* 2. Bleeds 1px past the bottom and side edges so overflow:hidden clips it cleanly */
 }
 
 @media (max-width: 700px) {
-    .story-photo-scene-2 img {
+    figure.story-photo-scene-2 {
         width: 90%;
+        /* Width goes on the figure, NOT the img */
+    }
+
+    .story-photo-scene-2 figcaption {
+        position: static;
+        /* Lifts the caption off the photo and places it neatly underneath */
+        padding: 12px 16px;
+        font-size: 0.88rem;
+        background: linear-gradient(180deg, rgba(20, 24, 28, 0.9) 0%, rgba(10, 12, 15, 0.98) 100%);
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
     }
 }
 
@@ -1201,9 +1230,11 @@ chapter-11-header {
         0% {
             background-position: 28%;
         }
+
         50% {
             background-position: 96%;
         }
+
         100% {
             background-position: 28%;
         }
@@ -1217,24 +1248,29 @@ chapter-11-header {
         0% {
             background-position: 21%;
         }
+
         2% {
             background-position: 21%;
         }
+
         49% {
             background-position: 100%;
         }
+
         51% {
             background-position: 100%;
         }
+
         99% {
             background-position: 21%;
         }
+
         100% {
             background-position: 21%;
         }
     }
 
-    
+
     .image-six {
         animation: panLeftAndRight6 15s linear infinite;
     }
@@ -1243,18 +1279,23 @@ chapter-11-header {
         0% {
             background-position: 7%;
         }
+
         2% {
             background-position: 7%;
         }
+
         49% {
             background-position: 73%;
         }
+
         51% {
             background-position: 73%;
         }
+
         98% {
             background-position: 7%;
         }
+
         100% {
             background-position: 7%;
         }
@@ -1268,15 +1309,19 @@ chapter-11-header {
         0% {
             background-position: 20%;
         }
+
         50% {
             background-position: 58%;
         }
+
         100% {
             background-position: 20%;
         }
     }
 
-    .image-five, .image-eight, .image-nine {
+    .image-five,
+    .image-eight,
+    .image-nine {
         animation: pandLeftAndRight 20s infinite;
     }
 
@@ -1284,9 +1329,11 @@ chapter-11-header {
         0% {
             background-position: 10%;
         }
+
         50% {
             background-position: 90%;
         }
+
         100% {
             background-position: 10%;
         }
