@@ -494,6 +494,19 @@ var lachineMarker = L.marker([45.432760, -73.692531], { icon: launchMarkerIcon }
 `);
 
 /* ========================================= */
+/* VERDUN */
+/* ========================================= */
+var verdunMarker = L.marker([45.454062, -73.563731], { icon: launchMarkerIcon })
+    .addTo(map)
+    .bindPopup(`
+    <h3>Verdun</h3>
+    <p>A launch spot in Montreal neslted between Nun's Island (Iles-des-Soeurs), on the Eastern side of the Lachine Rapids.
+    The launch gives access to a wide section of the Saint-Lawrence River that includes some islands, 
+    the beginning of the Lachine Rapids, Verdun Beach, the Saint Lawrence Seaway to the south (where commercial and cargo ships travel)
+    and everything on the south eastern shore of Montreal Island.</p>
+`);
+
+/* ========================================= */
 /* DOWKER ISLAND */
 /* ========================================= */
 var dowkerMarker = L.marker([45.402868, -73.896060])
