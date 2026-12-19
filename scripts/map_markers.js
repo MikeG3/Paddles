@@ -151,6 +151,14 @@ var dyersBayMarker = L.marker([45.163133, -81.336435], { icon: launchMarkerIcon 
     <img src="images/gallery/bruce/DyersBay.webp" style="width:250px;border-radius:10px;">
 `);
 
+var cabotHeadLightHouseMarker = L.marker([45.245417, -81.292025])
+    .addTo(map)
+    .bindPopup(`
+    <h3>Cabot Head Lighthouse</h3>
+    <p>A historic landmark on the Bruce Peninsula</p>
+    <img src="images/CabotHeadLightHouse.webp" style="width:250px;border-radius:10px;">
+`);
+
 /* ========================================= */
 /* GROTTO */
 /* ========================================= */
