@@ -1,3 +1,74 @@
+/* BACKGROUND SLIDESHOW */
+.gear-body {
+    position: relative;
+    isolation: isolate;
+    background: #f4f5f3;
+}
+
+.background-slideshow {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.bg-image {
+    position: absolute;
+    inset: 0;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0;
+    animation: backgroundFade 84s infinite;
+    filter: grayscale(45%) saturate(75%);
+}
+
+.bg1 {
+    background-image: url("../images/gear/gearbackground/20230807_205249.webp");
+    animation-delay: 0s;
+}
+
+.bg2 {
+    background-image: url("../images/gear/gearbackground/20230808_203850.webp");
+    animation-delay: 12s;
+}
+
+.bg3 {
+    background-image: url("../images/gear/gearbackground/20240820_093038.webp");
+    animation-delay: 24s;
+}
+
+.bg4 {
+    background-image: url("../images/gear/gearbackground/20240821_203321.webp");
+    animation-delay: 36s;
+}
+
+.bg5 {
+    background-image: url("../images/gear/gearbackground/20240901_150619.webp");
+    animation-delay: 48s;
+}
+
+.bg6 {
+    background-image: url("../images/gear/gearbackground/20250815_142645.webp");
+    animation-delay: 60s;
+}
+
+.bg7 {
+    background-image: url("../images/gear/gearbackground/20230807_205810.webp");
+    animation-delay: 72s;
+}
+
+@keyframes backgroundFade {
+    0% { opacity: 0; }
+    3.57% { opacity: 1; }
+    10.71% { opacity: 1; }
+    14.28% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+
+
 .gear-page {
     max-width: 1400px;
     margin: 0 auto;
@@ -7,15 +78,12 @@
 .gear-intro {
     max-width: 900px;
     text-align: center;
-
-    
     margin: 40px auto 35px;
     padding: 35px;
-    background: rgba(255,255,255,0.85);
+    background: rgba(255, 255, 255, 0.85);
     border-radius: 24px;
-    box-shadow:
-        0 12px 40px rgba(0,0,0,0.08);
-    border: 2px solid rgba(0,0,0,0.05);
+    box-shadow:  0 12px 40px rgba(0, 0, 0, 0.08);
+    border: 2px solid rgba(0, 0, 0, 0.05);
 }
 
 .gear-intro h1 {
@@ -29,7 +97,7 @@
     font-size: 1.2rem;
     line-height: 1.9;
     margin-bottom: 20px;
-    color: rgba(20,20,20,0.9);
+    color: rgba(20, 20, 20, 0.9);
 }
 
 .gear-category {
@@ -40,30 +108,33 @@
     font-family: 'permanent marker';
     text-align: center;
     margin-bottom: 50px;
-    font-size: clamp(2rem,4vw,3.5rem);
+    font-size: clamp(2rem, 4vw, 3.5rem);
     letter-spacing: 2px;
     padding-bottom: 15px;
-    border-bottom: 4px solid rgba(0,0,0,0.15);
+    border-bottom: 4px solid rgba(0, 0, 0, 0.15);
+    padding: 35px;
+    max-width: 900px;
+    margin: 100px auto;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 24px;
 }
 
 .gear-item {
     max-width: 1000px;
     margin: 0 auto 35px;
     padding: 35px;
-    background: rgba(255,255,255,0.85);
+    background: rgba(255, 255, 255, 0.85);
     border-radius: 24px;
-    box-shadow:
-        0 12px 40px rgba(0,0,0,0.08);
-    border: 2px solid rgba(0,0,0,0.05);
+    box-shadow:0 12px 40px rgba(0, 0, 0, 0.08);
+    border: 2px solid rgba(0, 0, 0, 0.05);
     transition:
         transform 0.3s ease,
         box-shadow 0.3s ease;
 }
 
 .gear-item:hover {
-    transform: translateY(-4px);
-    box-shadow:
-        0 20px 60px rgba(0,0,0,0.12);
+    box-shadow:  0 20px 60px rgba(0, 0, 0, 0.12);
 }
 
 .gear-item h3 {
@@ -76,7 +147,7 @@
     font-size: 1.1rem;
     line-height: 1.8;
     margin-bottom: 15px;
-    color: rgba(20,20,20,0.9);
+    color: rgba(20, 20, 20, 0.9);
 }
 
 .gear-item ul {
@@ -92,8 +163,7 @@
 .gear-story {
     margin-top: 25px;
     padding: 25px;
-    background:
-        rgba(245,245,245,0.9);
+    background:  rgba(245, 245, 245, 0.9);
     border-left: 6px solid #222;
     border-radius: 12px;
 }
@@ -104,17 +174,20 @@
 }
 
 .gear-note {
+    padding: 35px;
     max-width: 900px;
     margin: 100px auto;
     text-align: center;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 24px;
 }
 
 .gear-note blockquote {
     font-family: 'rock salt', cursive;
     font-size:
-        clamp(2rem,4vw,4rem);
+        clamp(2rem, 4vw, 4rem);
     line-height: 1.4;
-    color: rgba(20,20,20,0.85);
+    color: rgba(20, 20, 20, 0.85);
 }
 
 .gear-photo {
