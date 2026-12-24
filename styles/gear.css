@@ -237,11 +237,11 @@
 
 .gear-item-full-width-image img {
     display: block;
-    width: 100%;
-    max-width: none;
     max-height: 250px;
     object-fit: contain;
     border-radius: 12px;
+    width: auto;          /* Shrinks the box to match the image's actual width */
+    max-width: 100%;
 }
 
 /* ========================================= */
@@ -264,8 +264,19 @@
 }
 
 @media (max-width: 750px) {
-    .gear-intro, .gear-item, .gear-note, .gear-category h2 {
+
+    .gear-intro,
+    .gear-item,
+    .gear-note,
+    .gear-category h2 {
         width: 90%;
     }
+
+    /*
+    .gear-image-kayak {
+        width: 130%;
+        margin-left: -15%; 
+    }
+    */
 
 }
